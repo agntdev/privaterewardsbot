@@ -196,3 +196,6 @@ export function isAdmin(userId: number): boolean {
 export function hashUser(salt: string, userId: number): string {
   return createHash("sha256").update(`${salt}:${userId}`).digest("hex");
 }
+
+// Pre-seed a default welcome code so first-time users always see one available.
+createCode("WELCOME2026", 10, Date.now() + 24 * 60 * 60 * 1000);
