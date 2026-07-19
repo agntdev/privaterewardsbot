@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Request IG Followers",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Submit Instagram follower boost requests"
+            }
+          }
+        ],
+        "send": {
+          "callback": "boost:start"
+        }
+      }
+    ]
+  }
+]
