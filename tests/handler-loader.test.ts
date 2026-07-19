@@ -2,6 +2,9 @@ import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { buildBot } from "../src/bot.js";
 import { runSpecs, parseBotSpec } from "../src/toolkit/index.js";
+import { seedTestData } from "./setup.js";
+
+seedTestData();
 
 describe("buildBot handler loader", () => {
   it("loads src/handlers/start.ts so /start replies via the harness", async () => {

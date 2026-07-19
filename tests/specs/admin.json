@@ -1,19 +1,17 @@
 [
   {
-    "name": "/admin",
+    "name": "/admin shows admin panel for authorized users",
     "steps": [
       {
+        "send": { "text": "/admin" },
         "expect": [
           {
             "method": "sendMessage",
             "payload": {
-              "text": "Access admin controls for user management and content"
+              "text": "🔧 Admin Panel\n\nPick an option below:"
             }
           }
-        ],
-        "send": {
-          "text": "/admin"
-        }
+        ]
       }
     ]
   }

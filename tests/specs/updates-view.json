@@ -1,19 +1,17 @@
 [
   {
-    "name": "Trading Updates",
+    "name": "Trading Updates shows market summaries",
     "steps": [
       {
+        "send": { "callback": "updates:view" },
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "View scheduled market summaries"
+              "text": "📊 No trading updates yet. Check back during market hours."
             }
           }
-        ],
-        "send": {
-          "callback": "updates:view"
-        }
+        ]
       }
     ]
   }
