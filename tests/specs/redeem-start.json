@@ -1,19 +1,17 @@
 [
   {
-    "name": "Get Redeem Code",
+    "name": "Get Redeem Code shows available code",
     "steps": [
       {
+        "send": { "callback": "redeem:start" },
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "Request and redeem limited-use codes"
+              "text": "🎟 Available Code\n\nCode: WELCOME2026\nUses left: 10\nExpires in: 24h\n\nTap below to redeem."
             }
           }
-        ],
-        "send": {
-          "callback": "redeem:start"
-        }
+        ]
       }
     ]
   }

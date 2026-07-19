@@ -1,19 +1,17 @@
 [
   {
-    "name": "My Activity",
+    "name": "My Activity shows user dashboard",
     "steps": [
       {
+        "send": { "callback": "activity:view" },
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "Review redemptions, boost status, and quotas"
+              "text": "📋 Your Activity\n\n🎟 Redemptions: 0\n🚀 Boost requests used: 0/1\n⏳ Pending boosts: 0"
             }
           }
-        ],
-        "send": {
-          "callback": "activity:view"
-        }
+        ]
       }
     ]
   }

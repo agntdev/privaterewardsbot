@@ -1,19 +1,17 @@
 [
   {
-    "name": "Request IG Followers",
+    "name": "Request IG Followers shows boost options",
     "steps": [
       {
+        "send": { "callback": "boost:start" },
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "Submit Instagram follower boost requests"
+              "text": "🚀 Instagram Boost\n\nYou have 1 boost request(s) remaining.\n\nSend your Instagram handle (or skip by tapping a size below):"
             }
           }
-        ],
-        "send": {
-          "callback": "boost:start"
-        }
+        ]
       }
     ]
   }
