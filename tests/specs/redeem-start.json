@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Get Redeem Code",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Request and redeem limited-use codes"
+            }
+          }
+        ],
+        "send": {
+          "callback": "redeem:start"
+        }
+      }
+    ]
+  }
+]
